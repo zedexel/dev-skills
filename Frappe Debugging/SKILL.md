@@ -1,6 +1,11 @@
 ---
 name: frappe-debugging
-description: Debugging playbook for Frappe apps: diagnose missing/wrong values and API behaviour from data first (query the database through bench Python, inspect the record and tabVersion history, then run the endpoint query/helpers with the real ids). Use when investigating a missing or incorrect value, an endpoint response, a doctype/token/log row, or querying the local database.
+description: >- 
+   Debugging playbook for Frappe apps: diagnose missing/wrong values and API behaviour from data 
+   first (query the database through bench Python, inspect the record and tabVersion history, 
+   then run the endpoint query/helpers with the real ids). 
+   Use when investigating a missing or incorrect value, an endpoint response, 
+   a doctype/token/log row, or querying the local database.
 ---
 
 # Frappe debugging
