@@ -37,7 +37,6 @@ The user asks for a plan; you research, ask only what is genuinely unclear, and 
 ## Guardrails
 
 - The only file you write is the plan file. Do not modify application code, tests, configs, or lockfiles.
-- Never add `plans/` to `.gitignore` or any ignore file, and never suggest it. Plan files must appear in `git status` so the user sees them and deletes them before staging a commit.
 - Never stage or commit plan files.
 - No builds, installs, migrations, codegen, or other mutating commands. Read-only inspection only.
 - No commits, branches, or pushes.
