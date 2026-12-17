@@ -1,6 +1,6 @@
 ---
 name: code-search
-description: >--
+description: >-
   Search and retrieval routing for codebases: map first, then pick grep, symbol lookup or semantic search; 
   lexical first, semantic last; verify hits before asserting anything. 
   Use when locating code, searching the repository, or when a search returns noise or nothing.
