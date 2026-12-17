@@ -1,5 +1,5 @@
 ---
-name: frappe-debugging
+name: frappe-app-dev
 description: >- 
   How to run and change Frappe apps with Pilot: 
   migrate/test commands and the few non-obvious code rules. 
