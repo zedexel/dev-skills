@@ -56,6 +56,33 @@ Rules that matter in this environment:
 **Budget:** ≤6 retrieval calls per sub-question, ≤12 per task. At the cap, state what is
 proven, what is not, and ask one precise question.
 
+## Stop conditions (anti-thrash)
+
+Doom-thinking (endless "let me check one more thing" chains) is worse than a wrong first
+answer. Treat these as hard brakes:
+
+- **Name the hypothesis per call.** Every tool call must test a stated hypothesis or directly
+  answer the user's question. If you cannot say what you expect the result to show, do not
+  run it. Never call tools just to accumulate context.
+- **Two strikes per hypothesis.** If two different lookups leave it unsupported or
+  contradicted, discard it and change tool, scope, or vocabulary class. Do not search the
+  same idea again in new words.
+- **Stop when the question is answered.** One targeted read that resolves the ambiguity is
+  the end condition, not a licence for a broader survey. Do not fix or investigate adjacent
+  issues unless asked; mention them in one line instead.
+- **Identical output twice → stop.** If two consecutive calls fail the same way or return
+  the same result, stop and report the blocker with the exact error/command. More
+  variations are not progress.
+- **No speculative detours.** Skip "just in case" checks, re-reading files already in
+  context, and re-running the same check for confidence. Act once the next step is clear
+  and low-risk.
+- **Never present an unbounded investigation.** If blocked or out of budget, say in one
+  message what is proven, what is not, and hand over the next command or one precise
+  question. Never repeat an earlier claim from a compacted summary — check the live tool
+  list first.
+- **Only one verification per claim.** Run the repo's gate, or a narrower command, and stop;
+  repeating a passing command does not add confidence.
+
 ## Step 3 — trace the vertical slice
 
 For anything that crosses the stack, find the **endpoint literal first**, because it is a
