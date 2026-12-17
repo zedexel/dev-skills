@@ -1,6 +1,6 @@
 ---
 name: plan
-description: >-
+description:
    Research the codebase, ask only genuinely blocking questions, 
    then write a step-by-step implementation plan directly into a uniquely named plan file. 
    Use when the user asks for a plan, design, or approach before implementation.
