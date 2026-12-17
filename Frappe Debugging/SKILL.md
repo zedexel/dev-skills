@@ -11,7 +11,7 @@ description: >-
 # Frappe debugging
 
 Data-first playbook for any Frappe app. Project-specific bench rules (core isolation,
-which sites may be touched, test-site rules) live in the project's own skill.
+which sites may be touched, test-site rules) live in the project's own docs (e.g. `AGENTS.md`).
 
 ## Data before code
 
